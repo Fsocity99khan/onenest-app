@@ -1,0 +1,16 @@
+{
+  "appId": "in.codemetric.onenest",
+  "appName": "OneNest",
+  "webDir": "www",
+  "backgroundColor": "#FAF9F7",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#FAF9F7"
+  },
+  "ios": {
+    "backgroundColor": "#FAF9F7",
+    "contentInset": "always"
+  }
+}
